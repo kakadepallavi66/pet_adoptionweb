@@ -1,0 +1,42 @@
+/* home.css */
+
+.home {
+  background-image: url("puppy.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.logo h1 {
+  font-family: 'Meddon', cursive;
+  font-size: 60px;
+  color: #ffcc70;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.content h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.content button {
+  padding: 12px 25px;
+  background: #ffcc70;
+  border: none;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.content button:hover {
+  background: #ffa500;
+  transform: scale(1.05);
+}

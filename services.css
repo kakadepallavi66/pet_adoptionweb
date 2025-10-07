@@ -1,0 +1,33 @@
+/* services.css */
+
+.services {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 80px 20px;
+  background: #fff;
+  flex-wrap: wrap;
+}
+
+.service-box {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 250px;
+}
+
+.service-box img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+.service-box h3 {
+  color: #ff7f50;
+  margin-bottom: 10px;
+}
+
+.service-box p {
+  color: #555;
+}

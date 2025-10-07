@@ -1,0 +1,43 @@
+/* stats.css */
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 60px 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.stat-box {
+  width: 200px;
+  padding: 20px;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+}
+
+.stat-box img {
+  width: 50px;
+  margin-bottom: 15px;
+  filter: brightness(0) saturate(100%) invert(43%) sepia(99%) saturate(1254%) hue-rotate(329deg) brightness(104%) contrast(91%);
+}
+
+.stat-box h2 {
+  font-size: 32px;
+  color: #ff5e5e;
+  margin-bottom: 8px;
+}
+
+.stat-box p {
+  font-size: 16px;
+  color: #555;
+  background-color: #f1f1f1;
+  padding: 8px 12px;
+  border-radius: 20px;
+  display: inline-block;
+}
